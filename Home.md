@@ -16,3 +16,5 @@
 * CozCaps
 * Nubbinator
 * Deathcaps
+
+All content is from [keycap.info](https://keycap.info)
