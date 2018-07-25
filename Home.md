@@ -5,8 +5,14 @@
 * [Clack Factory](https://tinyurl.com/luxyrgx)
 * [Nightcaps/ETF](https://docs.google.com/document/d/1GpFn7f6xb2hF0REHKe4ts2wUeHR5CLX8yUMAqSlGW0k/edit#)
 * [GAF](https://docs.google.com/document/d/1AdPXkALzPErnyMQZrWDJ6o-jCvFB34XeZyz00FDDvLY/edit)
-* [JAK](https://docs.google.com/document/d/15c2a6DnBQPJbnVhbjH54KIKVr_I-twb7EQgXB37GAlM/edit##)
+* [JustAnotherKeymaker](https://docs.google.com/document/d/15c2a6DnBQPJbnVhbjH54KIKVr_I-twb7EQgXB37GAlM/edit##)
 * [KBK/KWK](https://docs.google.com/document/d/1656SEjL_uolfVYeUgiAjbelyM_HhxAg77oTCPWiviD8/edit)
 * [KeyForge](https://docs.google.com/document/d/1d-CVHj9vA0l-qQjYOFws6Wh9YPLSpCfFCwGDsmDLoJA/edit)
 * [KeyKollectiv](https://docs.google.com/document/d/18jTzayNzUDECKOfe-ZXa6oDucNj8_Pp0jEjsdzvvSws/edit#)
 * [Polymer Salon](https://docs.google.com/document/d/16FowOOELHP9DmQ7rKdVmgvvEGEgiOhwDtxAA58IDJCg/edit#)
+* [Sludgekidd](https://docs.google.com/document/d/1NDxNP0oKZOGW_13FrXevtgagTYmgHTGn66V7MYf7sx0/edit)
+* Suited Up Keycaps
+* Zorb 
+* CozCaps
+* Nubbinator
+* Deathcaps
