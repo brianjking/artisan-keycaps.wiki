@@ -15,7 +15,7 @@
 * Suited Up Keycaps
 * Zorb 
 * CozCaps
-* Nubbinator
+* [Nubbinator](https://docs.google.com/document/d/1sjsPqvqcjt3Wm3MDomwffYVQYjn_g3SDQX-7G1bNN0U/edit?ts=5ba849dd#)
 * [Deathcaps](https://death-caps.com/prior-sales)
 * [TinyMakesThings](https://docs.google.com/document/d/17Zb-LmujFdcnOZ2_VFhoPHKP1gZJmzEKJH2fawFeqpk/edit?usp=sharing)
 
