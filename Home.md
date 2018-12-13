@@ -18,6 +18,7 @@
 * [Nubbinator](https://docs.google.com/document/d/1sjsPqvqcjt3Wm3MDomwffYVQYjn_g3SDQX-7G1bNN0U/edit?ts=5ba849dd#)
 * [Deathcaps](https://death-caps.com/prior-sales)
 * [TinyMakesThings](https://docs.google.com/document/d/17Zb-LmujFdcnOZ2_VFhoPHKP1gZJmzEKJH2fawFeqpk/edit?usp=sharing)
+* [Level Caps](https://docs.google.com/document/d/1_9U5dSSCKeSQcBIhbHPigUs7jiF0AqNI0MYo5KNtpJ8/edit#heading=h.uhw0bkbpipjx)
 
 
 All content is from [keycap.info](https://keycap.info). This is simply a mirror of the Google Docs Artisan Keycap archives maintained by Beehatch.
